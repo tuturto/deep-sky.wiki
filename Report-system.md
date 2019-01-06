@@ -1,0 +1,3 @@
+Playing Deep Sky revolves around various reports. For example, when viewing a [[Planet]] page, player is presented with information that has been gathered over time and aggregated to form a report. Various information has date information attached to them, indicating when the information was last updated.
+
+It is possible (and very likely even, depending on the viewed thing) that information isn't up to date, correct or complete. For example, when a new star is dicovered, initially only name and location is known. As time progresses and more observations are done, luminosity class and spectral types are eventually revealed.
